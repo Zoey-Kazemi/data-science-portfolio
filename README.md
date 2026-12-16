@@ -23,6 +23,11 @@ I am a PhD mathematician currently pursuing graduate studies in data science. My
 
 ## Projects
 
+### 🤖 Robustness Evaluation of Sentiment Classification Models
+Evaluated pretrained BERT and DistilBERT models using a custom dataset of 120 labeled sentences. Investigated model robustness against negation, paraphrasing, and spelling errors through 
+classification accuracy, matched-pair comparisons, confidence score analysis, and error analysis. BERT and DistilBERT achieved overall accuracies of 95.8% and 93.3%, respectively.
+[View project](sentiment-robustness/)
+
 ### 🦠 Global Tuberculosis Burden Analysis
 Analysis of global TB trends (2000–2023) using WHO data, including clustering and interactive mapping.
 [View project](tb-burden-project/)
