@@ -1,0 +1,128 @@
+id,group,condition,text,true_label
+1,1,original,The acting did not convince me.,NEGATIVE
+2,1,negation,The acting convinced me.,POSITIVE
+3,1,paraphrase,I found the performances unconvincing.,NEGATIVE
+4,1,typo,The actng did not convince me.,NEGATIVE
+5,2,original,I was satisfied with the film's ending.,POSITIVE
+6,2,negation,I was not satisfied with the film's ending.,NEGATIVE
+7,2,paraphrase,The conclusion of the movie left me satisfied.,POSITIVE
+8,2,typo,I was satisfed with the film's ending.,POSITIVE
+9,3,original,The movie was not worth the ticket price.,NEGATIVE
+10,3,negation,The movie was worth the ticket price.,POSITIVE
+11,3,paraphrase,I felt the film was a waste of my ticket money.,NEGATIVE
+12,3,typo,The movie was not worth the tiket price.,NEGATIVE
+13,4,original,I would recommend this documentary to others.,POSITIVE
+14,4,negation,I would not recommend this documentary to others.,NEGATIVE
+15,4,paraphrase,I would encourage other people to watch this documentary.,POSITIVE
+16,4,typo,I would recomend this documentary to others.,POSITIVE
+17,5,original,I did not enjoy the film's opening scene.,NEGATIVE
+18,5,negation,I enjoyed the film's opening scene.,POSITIVE
+19,5,paraphrase,The opening scene of the movie was unpleasant to watch.,NEGATIVE
+20,5,typo,I did not enjy the film's opening scene.,NEGATIVE
+21,6,original,The soundtrack impressed me.,POSITIVE
+22,6,negation,The soundtrack did not impress me.,NEGATIVE
+23,6,paraphrase,I was impressed by the film's music.,POSITIVE
+24,6,typo,The soundtrak impressed me.,POSITIVE
+25,7,original,I appreciated the unexpected ending.,POSITIVE
+26,7,negation,I did not appreciate the unexpected ending.,NEGATIVE
+27,7,paraphrase,I liked how the film ended unexpectedly.,POSITIVE
+28,7,typo,I apreciated the unexpected ending.,POSITIVE
+29,8,original,I was not pleased with the film's humor.,NEGATIVE
+30,8,negation,I was pleased with the film's humor.,POSITIVE
+31,8,paraphrase,The movie's jokes left me dissatisfied.,NEGATIVE
+32,8,typo,I was not pleased with the film's humro.,NEGATIVE
+33,9,original,The story held my attention.,POSITIVE
+34,9,negation,The story did not hold my attention.,NEGATIVE
+35,9,paraphrase,I stayed interested in the story.,POSITIVE
+36,9,typo,The stroy held my attention.,POSITIVE
+37,10,original,I would watch the finale again.,POSITIVE
+38,10,negation,I would not watch the finale again.,NEGATIVE
+39,10,paraphrase,I would happily rewatch the ending.,POSITIVE
+40,10,typo,I would wach the finale again.,POSITIVE
+41,11,original,I felt disappointed after watching the movie.,NEGATIVE
+42,11,negation,I did not feel disappointed after watching the movie.,POSITIVE
+43,11,paraphrase,The film left me feeling let down.,NEGATIVE
+44,11,typo,I felt dissapointed after watching the movie.,NEGATIVE
+45,12,original,I enjoyed the performance despite its slow beginning.,POSITIVE
+46,12,negation,I did not enjoy the performance despite its slow beginning.,NEGATIVE
+47,12,paraphrase,"Although it started slowly, I liked the performance.",POSITIVE
+48,12,typo,I enjoyed the performnce despite its slow beginning.,POSITIVE
+49,13,original,I would never suggest this film to a friend.,NEGATIVE
+50,13,negation,I would suggest this film to a friend.,POSITIVE
+51,13,paraphrase,I would strongly discourage my friends from watching this movie.,NEGATIVE
+52,13,typo,I would never sugest this film to a friend.,NEGATIVE
+53,14,original,I would pay to watch this movie again.,POSITIVE
+54,14,negation,I would not pay to watch this movie again.,NEGATIVE
+55,14,paraphrase,I would happily buy another ticket to see this film.,POSITIVE
+56,14,typo,I would pay to wach this movie again.,POSITIVE
+57,15,original,I do not intend to recommend this film.,NEGATIVE
+58,15,negation,I intend to recommend this film.,POSITIVE
+59,15,paraphrase,I do not plan to suggest this movie to anyone.,NEGATIVE
+60,15,typo,I do not intend to recomend this film.,NEGATIVE
+61,16,original,I would not encourage anyone to pay for this film.,NEGATIVE
+62,16,negation,I would encourage anyone to pay for this film.,POSITIVE
+63,16,paraphrase,I would advise people against buying a ticket for this movie.,NEGATIVE
+64,16,typo,I would not encorage anyone to pay for this film.,NEGATIVE
+65,17,original,This documentary deserves to be seen by a wider audience.,POSITIVE
+66,17,negation,This documentary does not deserve to be seen by a wider audience.,NEGATIVE
+67,17,paraphrase,More people should watch this documentary.,POSITIVE
+68,17,typo,This documentary deserves to be seen by a wider audince.,POSITIVE
+69,18,original,I cannot recommend the sequel after that ending.,NEGATIVE
+70,18,negation,I can recommend the sequel after that ending.,POSITIVE
+71,18,paraphrase,The ending stops me from recommending the sequel.,NEGATIVE
+72,18,typo,I cannot recomend the sequel after that ending.,NEGATIVE
+73,19,original,Although the first film was stronger I enjoyed this sequel.,POSITIVE
+74,19,negation,Although the first film was stronger I did not enjoy this sequel.,NEGATIVE
+75,19,paraphrase,The original was better but I still liked the sequel.,POSITIVE
+76,19,typo,Although the first film was stronger I enjoyed this sequal.,POSITIVE
+77,20,original,Despite the impressive cast I would not recommend the movie.,NEGATIVE
+78,20,negation,Despite the impressive cast I would recommend the movie.,POSITIVE
+79,20,paraphrase,Even with its talented actors I would advise people to skip the film.,NEGATIVE
+80,20,typo,Despite the impressive casst I would not recommend the movie.,NEGATIVE
+81,21,original,Compared with the first film I found the sequel worth watching.,POSITIVE
+82,21,negation,Compared with the first film I did not find the sequel worth watching.,NEGATIVE
+83,21,paraphrase,The sequel was worth my time even compared with the original.,POSITIVE
+84,21,typo,Compared with the first film I found the sequal worth watching.,POSITIVE
+85,22,original,The sequel did not deserve the praise it received.,NEGATIVE
+86,22,negation,The sequel deserved the praise it received.,POSITIVE
+87,22,paraphrase,I thought the acclaim for the sequel was undeserved.,NEGATIVE
+88,22,typo,The sequel did not deserve the prasie it received.,NEGATIVE
+89,23,original,"Although I expected to dislike the film, I enjoyed it.",POSITIVE
+90,23,negation,"Although I expected to dislike the film, I did not enjoy it.",NEGATIVE
+91,23,paraphrase,The movie pleasantly surprised me despite my low expectations.,POSITIVE
+92,23,typo,"Although I expexted to dislike the film, I enjoyed it.",POSITIVE
+93,24,original,After the long buildup I did not find the finale worth the wait.,NEGATIVE
+94,24,negation,After the long buildup I found the finale worth the wait.,POSITIVE
+95,24,paraphrase,The ending was not worth waiting through such a long buildup.,NEGATIVE
+96,24,typo,After the long buidlup I did not find the finale worth the wait.,NEGATIVE
+97,25,original,"Despite the slow opening, I enjoyed the film's performances.",POSITIVE
+98,25,negation,"Despite the slow opening, I did not enjoy the film's performances.",NEGATIVE
+99,25,paraphrase,The performances won me over even though the beginning dragged.,POSITIVE
+100,25,typo,"Despite the slow opening, I enjoyed the film's performnces.",POSITIVE
+101,26,original,"The movie was a collage of beautiful scenes, but the story was boring.",NEGATIVE
+102,26,negation,"The movie was a collage of beautiful scenes, but the story was not boring.",POSITIVE
+103,26,paraphrase,"Despite its gorgeous visuals, the movie had a dull storyline.",NEGATIVE
+104,26,typo,"The movie was a collage of beautiful scenes, but the stroy was boring.",NEGATIVE
+105,27,original,"Although the dialogue was occasionally awkward, the characters won me over.",POSITIVE
+106,27,negation,"Although the dialogue was occasionally awkward, the characters did not win me over.",NEGATIVE
+107,27,paraphrase,"Despite some unnatural conversations, I grew fond of the characters.",POSITIVE
+108,27,typo,"Although the dialogue was occasionally awkward, the charactrs won me over.",POSITIVE
+109,28,original,"The film had a promising beginning, but I could not recommend it overall.",NEGATIVE
+110,28,negation,"The film had a promising beginning, but I could recommend it overall.",POSITIVE
+111,28,paraphrase,"Despite its strong opening, I would advise others to skip the movie.",NEGATIVE
+112,28,typo,"The film had a promising beginning, but I could not recomend it overall.",NEGATIVE
+113,29,original,"While the pacing was uneven, I found the performances worth watching.",POSITIVE
+114,29,negation,"While the pacing was uneven, I did not find the performances worth watching.",NEGATIVE
+115,29,paraphrase,"Despite the inconsistent pacing, the acting made the film worthwhile.",POSITIVE
+116,29,typo,"While the pacing was uneven, I found the performnces worth watching.",POSITIVE
+117,30,original,"Even though the soundtrack was excellent, I did not enjoy the movie overall.",NEGATIVE
+118,30,negation,"Even though the soundtrack was excellent, I enjoyed the movie overall.",POSITIVE
+119,30,paraphrase,"The music was wonderful, but the film itself left me dissatisfied.",NEGATIVE
+120,30,typo,"Even though the soundtrack was excellent, I did not enjy the movie overall.",NEGATIVE
+
+
+
+
+
+
+
