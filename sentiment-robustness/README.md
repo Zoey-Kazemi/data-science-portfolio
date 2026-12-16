@@ -18,7 +18,6 @@ organized into 30 groups, each containing:
 - Classification accuracy
 - Matched-pair evaluation
 - Confidence score analysis
-- Comparative error analysis
 
 ## Results
 
